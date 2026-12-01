@@ -54,9 +54,7 @@ Leave-Management-System/
 - The project files target the older .NET Framework 4.5. Compatibility with newer Visual Studio installations has not been tested in this prepared package.
 - This package has been cleaned for repository sharing, but it has not been compiled or runtime-tested after cleanup.
 
-## Screenshots
 
-Add screenshots of the actual application interface to the `screenshots/` folder. Use only screenshots with fictional test data. Blur or remove names, addresses, passwords, employee IDs and any other personal or confidential information.
 
 ## Security and academic-use notes
 
